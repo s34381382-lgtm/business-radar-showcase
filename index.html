@@ -1,5 +1,16 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; form-action 'none'; base-uri 'none'"><title>Business Radar — сайт расширения для 2ГИС · Портфолио</title><style>
-    
+<!DOCTYPE html>
+<html lang="ru">
+<head><meta name="robots" content="noindex"><meta http-equiv="Content-Security-Policy" content="connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Business Radar — Premium подписка для сбора клиентов из 2ГИС</title>
+  <meta name="description" content="Собирайте контакты компаний из 2ГИС без ограничений. Turbo-режим, Smart-фильтры, экспорт в Excel. Оформите Premium подписку.">
+  <meta name="theme-color" content="#0f0f23">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    /* ===== RESET & BASE ===== */
     *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
     html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
     body {
@@ -16,7 +27,7 @@
     input { font-family: inherit; outline: none; }
     img { max-width: 100%; display: block; }
 
-    
+    /* ===== UTILITY ===== */
     .container {
       max-width: 1140px;
       margin: 0 auto;
@@ -61,7 +72,7 @@
       background-clip: text;
     }
 
-    
+    /* ===== ANIMATIONS ===== */
     @keyframes fadeInUp {
       from { opacity: 0; transform: translateY(32px); }
       to { opacity: 1; transform: translateY(0); }
@@ -101,7 +112,7 @@
     .reveal-delay-4 { transition-delay: 0.4s; }
     .reveal-delay-5 { transition-delay: 0.5s; }
 
-    
+    /* ===== HEADER / NAVBAR ===== */
     .navbar {
       position: fixed;
       top: 0;
@@ -177,7 +188,7 @@
       box-shadow: 0 8px 24px rgba(6, 182, 212, 0.3);
     }
 
-    
+    /* Mobile menu */
     .mobile-toggle {
       display: none;
       flex-direction: column;
@@ -232,7 +243,7 @@
       }
     }
 
-    
+    /* ===== HERO ===== */
     .hero {
       position: relative;
       min-height: 100vh;
@@ -409,7 +420,7 @@
       .hero-stat-value { font-size: 22px; }
     }
 
-    
+    /* ===== HOW IT WORKS ===== */
     .how-it-works {
       padding: 100px 0;
       position: relative;
@@ -480,7 +491,7 @@
       .steps-grid::before { display: none; }
     }
 
-    
+    /* ===== FEATURES ===== */
     .features {
       padding: 100px 0;
       background: linear-gradient(180deg, transparent, rgba(6, 182, 212, 0.03) 50%, transparent);
@@ -559,7 +570,7 @@
       .features-grid { grid-template-columns: 1fr; }
     }
 
-    
+    /* ===== PRICING ===== */
     .pricing {
       padding: 100px 0;
       position: relative;
@@ -705,7 +716,7 @@
       .pricing-card.featured:hover { transform: translateY(-6px); }
     }
 
-    
+    /* ===== COMPARISON TABLE ===== */
     .comparison {
       padding: 100px 0;
       position: relative;
@@ -773,7 +784,7 @@
       .comparison-table tbody td { padding: 14px 16px; font-size: 13px; }
     }
 
-    
+    /* ===== LICENSE CHECK ===== */
     .license-check {
       padding: 100px 0;
       background: linear-gradient(180deg, transparent, rgba(6, 182, 212, 0.02) 50%, transparent);
@@ -906,7 +917,7 @@
       .license-form-wrap { padding: 24px; }
     }
 
-    
+    /* ===== FAQ ===== */
     .faq {
       padding: 100px 0;
       position: relative;
@@ -979,7 +990,7 @@
     }
     .faq-answer-inner a:hover { color: #22d3ee; }
 
-    
+    /* ===== FOOTER ===== */
     .footer {
       padding: 48px 0;
       border-top: 1px solid rgba(255,255,255,0.06);
@@ -1036,7 +1047,7 @@
       .footer-left { flex-direction: column; align-items: center; }
     }
 
-    
+    /* ===== PAYMENT MODAL ===== */
     .pay-overlay {
       display: none;
       position: fixed;
@@ -1147,8 +1158,14 @@
       color: #6b7280;
     }
     .pay-modal-footer a { color: #06b6d4; text-decoration: underline; }
-  
-.reveal{opacity:1!important;transform:none!important}html{scroll-padding-top:82px}.sample{font:500 14px/1.5 system-ui;color:#b1bfce}.navbar-inner{display:flex;justify-content:space-between}</style></head><body><nav class="navbar"><div class="navbar-inner"><a href="#" class="navbar-logo">
+  </style>
+</head>
+<body>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar-inner">
+      <a href="#" class="navbar-logo">
         <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
           <rect width="32" height="32" rx="8" fill="url(#logo-grad)"/>
           <path d="M9 16C9 12.134 12.134 9 16 9C19.866 9 23 12.134 23 16C23 19.866 19.866 23 16 23" stroke="white" stroke-width="2" stroke-linecap="round"/>
@@ -1158,7 +1175,22 @@
           <defs><linearGradient id="logo-grad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"><stop stop-color="#06b6d4"/><stop offset="1" stop-color="#3b82f6"/></linearGradient></defs>
         </svg>
         Business Radar
-      </a><span class="sample">Демо для портфолио</span></div></nav><section class="hero" id="hero">
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#features" onclick="closeMenu()">Возможности</a></li>
+        <li><a href="#pricing" onclick="closeMenu()">Тарифы</a></li>
+        <li><a href="#faq" onclick="closeMenu()">FAQ</a></li>
+        <li><a href="#license" onclick="closeMenu()">Проверка лицензии</a></li>
+        <li><a href="#pricing" class="nav-cta" onclick="closeMenu()">Оформить Premium</a></li>
+      </ul>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ==================== HERO ==================== -->
+  <section class="hero" id="hero">
     <div class="hero-bg"></div>
     <div class="hero-grid"></div>
     <div class="hero-orb hero-orb-1"></div>
@@ -1167,7 +1199,7 @@
       <div class="hero-content">
         <div class="hero-badge">
           <span class="hero-badge-dot"></span>
-          Портфолио · Chrome-расширение для 2ГИС
+          Chrome Extension для 2ГИС
         </div>
         <h1 class="hero-title">
           Собирайте клиентов<br>из 2ГИС <em>без ограничений</em>
@@ -1176,8 +1208,8 @@
           Автоматический сбор контактов компаний, телефонов, email, Telegram и соцсетей. Экспорт в Excel за пару кликов.
         </p>
         <div class="hero-actions">
-          <a href="#how" class="btn-primary">
-            Как это работает
+          <a href="#pricing" class="btn-primary">
+            Оформить Premium
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
           </a>
           <a href="#features" class="btn-secondary">
@@ -1202,7 +1234,9 @@
       </div>
     </div>
   </section>
-<section class="how-it-works" id="how">
+
+  <!-- ==================== HOW IT WORKS ==================== -->
+  <section class="how-it-works" id="how">
     <div class="container">
       <div style="text-align:center" class="reveal">
         <span class="section-label">Как это работает</span>
@@ -1237,7 +1271,9 @@
       </div>
     </div>
   </section>
-<section class="features" id="features">
+
+  <!-- ==================== FEATURES ==================== -->
+  <section class="features" id="features">
     <div class="container">
       <div style="text-align:center" class="reveal">
         <span class="section-label">Возможности</span>
@@ -1301,4 +1337,379 @@
 
       </div>
     </div>
-  </section><footer class="sample" style="padding:28px;text-align:center">Демонстрационная версия сайта. Оплата и выдача лицензий отключены.</footer></body></html>
+  </section>
+
+  <!-- ==================== PRICING ==================== -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div style="text-align:center" class="reveal">
+        <span class="section-label">Тарифы</span>
+        <h2 class="section-title">Выберите свой план</h2>
+        <p class="section-subtitle" style="margin:0 auto">Все планы включают полный набор Premium-возможностей. Оплата через ЮMoney.</p>
+      </div>
+      <div class="pricing-grid">
+
+        <!-- 1 week -->
+        <div class="pricing-card reveal reveal-delay-1">
+          <div class="pricing-period">1 неделя</div>
+          <div class="pricing-price">990 <span>&#8381;</span></div>
+          <span class="pricing-savings hidden">-</span>
+          <ul class="pricing-features">
+            <li>Безлимитный сбор контактов</li>
+            <li>Turbo режим (7 сек интервал)</li>
+            <li>Lite режим</li>
+            <li>Smart фильтры</li>
+            <li>Расчёт дистанции</li>
+            <li>Экспорт 25 колонок</li>
+          </ul>
+          <button onclick="openPayModal('week', 990, '1 неделя')" class="pricing-btn pricing-btn-secondary">Попробовать</button>
+        </div>
+
+        <!-- 2 weeks (featured) -->
+        <div class="pricing-card featured reveal reveal-delay-2">
+          <div class="pricing-badge">Популярный</div>
+          <div class="pricing-period">2 недели</div>
+          <div class="pricing-price">1 690 <span>&#8381;</span></div>
+          <span class="pricing-savings">Экономия 15%</span>
+          <ul class="pricing-features">
+            <li>Безлимитный сбор контактов</li>
+            <li>Turbo режим (7 сек интервал)</li>
+            <li>Lite режим</li>
+            <li>Smart фильтры</li>
+            <li>Расчёт дистанции</li>
+            <li>Экспорт 25 колонок</li>
+          </ul>
+          <button onclick="openPayModal('two_weeks', 1690, '2 недели')" class="pricing-btn pricing-btn-primary">Оформить</button>
+        </div>
+
+        <!-- 1 month -->
+        <div class="pricing-card reveal reveal-delay-3">
+          <div class="pricing-period">1 месяц</div>
+          <div class="pricing-price">2 990 <span>&#8381;</span></div>
+          <span class="pricing-savings">Экономия 25%</span>
+          <ul class="pricing-features">
+            <li>Безлимитный сбор контактов</li>
+            <li>Turbo режим (7 сек интервал)</li>
+            <li>Lite режим</li>
+            <li>Smart фильтры</li>
+            <li>Расчёт дистанции</li>
+            <li>Экспорт 25 колонок</li>
+          </ul>
+          <button onclick="openPayModal('month', 2990, '1 месяц')" class="pricing-btn pricing-btn-secondary">Лучшая цена</button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== COMPARISON ==================== -->
+  <section class="comparison" id="comparison">
+    <div class="container">
+      <div style="text-align:center" class="reveal">
+        <span class="section-label">Сравнение</span>
+        <h2 class="section-title">Free vs Premium</h2>
+        <p class="section-subtitle" style="margin:0 auto">Подробное сравнение возможностей бесплатной и премиум версий</p>
+      </div>
+      <div class="comparison-table-wrap reveal">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th>Параметр</th>
+              <th>Free</th>
+              <th>Premium</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Лимит контактов</td>
+              <td>500 контактов</td>
+              <td><span class="comparison-check">Безлимитно</span></td>
+            </tr>
+            <tr>
+              <td>Скорость сбора</td>
+              <td>20 сек интервал</td>
+              <td><span class="comparison-check">Turbo — 3x быстрее</span></td>
+            </tr>
+            <tr>
+              <td>Режим загрузки</td>
+              <td>Стандартный</td>
+              <td><span class="comparison-check">Lite режим (без картинок)</span></td>
+            </tr>
+            <tr>
+              <td>Контактов за сессию</td>
+              <td>До 500</td>
+              <td><span class="comparison-check">До 10 000</span></td>
+            </tr>
+            <tr>
+              <td>Smart фильтры</td>
+              <td>Недоступно</td>
+              <td><span class="comparison-check">Все фильтры</span></td>
+            </tr>
+            <tr>
+              <td>Расчёт дистанции</td>
+              <td>Недоступно</td>
+              <td><span class="comparison-check">Автоматический</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== LICENSE CHECK ==================== -->
+  <section class="license-check" id="license">
+    <div class="container">
+      <div style="text-align:center" class="reveal">
+        <span class="section-label">Лицензия</span>
+        <h2 class="section-title">Проверка лицензии</h2>
+        <p class="section-subtitle" style="margin:0 auto">Введите email, указанный при оплате, чтобы проверить статус вашей подписки</p>
+      </div>
+      <div class="license-form-wrap reveal">
+        <form id="licenseForm" autocomplete="off">
+          <div class="license-input-group">
+            <input
+              type="email"
+              id="licenseEmail" value="demo@example.com" readonly
+              class="license-input"
+              placeholder="Введите ваш email"
+              required
+              autocomplete="email"
+            >
+            <button type="submit" class="license-submit" id="licenseBtn">
+              Проверить
+            </button>
+          </div>
+        </form>
+        <div class="license-result" id="licenseResult"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FAQ ==================== -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <div style="text-align:center" class="reveal">
+        <span class="section-label">Вопросы</span>
+        <h2 class="section-title">Частые вопросы</h2>
+        <p class="section-subtitle" style="margin:0 auto">Ответы на популярные вопросы о Business Radar</p>
+      </div>
+      <div class="faq-list">
+
+        <div class="faq-item reveal">
+          <button class="faq-question" aria-expanded="false">
+            Как установить расширение?
+            <span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Перейдите в <a href="https://chromewebstore.google.com" target="_blank" rel="noopener">Chrome Web Store</a>, найдите «Business Radar» и нажмите «Установить». Расширение автоматически появится в панели Chrome. После установки откройте 2gis.ru и расширение будет готово к работе.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-question" aria-expanded="false">
+            Как оплатить подписку?
+            <span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Оплата производится через <a href="#pricing" style="color:#06b6d4;">ЮMoney</a>. Выберите тариф, введите email и оплатите банковской картой. Лицензионный ключ будет отправлен на ваш email автоматически после подтверждения оплаты.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-question" aria-expanded="false">
+            Как активировать ключ?
+            <span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Откройте расширение Business Radar, нажмите на иконку ключа или кнопку «Premium» и введите полученный лицензионный ключ в модальном окне активации. Статус обновится мгновенно.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-question" aria-expanded="false">
+            Где найти мой ключ?
+            <span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Полный лицензионный ключ отправлен на email, который вы указали при оплате. Проверьте папку «Входящие» и «Спам». Также вы можете использовать раздел <a href="#license">Проверка лицензии</a> выше, чтобы узнать статус вашей подписки.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-question" aria-expanded="false">
+            Можно ли использовать на нескольких устройствах?
+            <span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Один лицензионный ключ привязан к одному устройству. Если вам нужно использовать Premium на нескольких устройствах, потребуется приобрести отдельный ключ для каждого.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-question" aria-expanded="false">
+            Что будет после истечения подписки?
+            <span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              После истечения подписки расширение автоматически переключится на бесплатный режим с лимитом 500 контактов. Все ранее собранные данные сохраняются. Вы можете продлить подписку в любой момент через <a href="#pricing">страницу тарифов</a>.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-left">
+          <span class="footer-copy">&copy; 2026 Business Radar. Все права защищены.</span>
+          <div class="footer-links">
+            <span>Демо для портфолио</span>
+            <span>Business Radar</span>
+          </div>
+        </div>
+        <div class="footer-social">
+          <span>Business Radar</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== JAVASCRIPT ==================== -->
+  <script>
+    /* ===== MOBILE MENU ===== */
+    const mobileToggle = document.getElementById('mobileToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    mobileToggle.addEventListener('click', function() {
+      this.classList.toggle('active');
+      navLinks.classList.toggle('open');
+      document.body.style.overflow = navLinks.classList.contains('open') ? 'hidden' : '';
+    });
+
+    function closeMenu() {
+      mobileToggle.classList.remove('active');
+      navLinks.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    /* ===== NAVBAR SCROLL ===== */
+    const navbar = document.getElementById('navbar');
+    let lastScroll = 0;
+
+    window.addEventListener('scroll', function() {
+      const currentScroll = window.pageYOffset;
+      if (currentScroll > 40) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+      lastScroll = currentScroll;
+    }, { passive: true });
+
+    /* ===== SCROLL REVEAL ===== */
+    const revealElements = document.querySelectorAll('.reveal');
+
+    const revealObserver = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, {
+      threshold: 0.08,
+      rootMargin: '0px 0px -40px 0px'
+    });
+
+    revealElements.forEach(function(el) {
+      revealObserver.observe(el);
+    });
+
+    /* ===== FAQ ACCORDION ===== */
+    document.querySelectorAll('.faq-question').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        const item = this.parentElement;
+        const answer = item.querySelector('.faq-answer');
+        const isOpen = item.classList.contains('open');
+
+        // Close all others
+        document.querySelectorAll('.faq-item.open').forEach(function(openItem) {
+          if (openItem !== item) {
+            openItem.classList.remove('open');
+            openItem.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+            openItem.querySelector('.faq-answer').style.maxHeight = '0';
+          }
+        });
+
+        // Toggle current
+        if (isOpen) {
+          item.classList.remove('open');
+          this.setAttribute('aria-expanded', 'false');
+          answer.style.maxHeight = '0';
+        } else {
+          item.classList.add('open');
+          this.setAttribute('aria-expanded', 'true');
+          answer.style.maxHeight = answer.scrollHeight + 'px';
+        }
+      });
+    });
+
+    function openPayModal(plan, amount, label) {
+
+
+
+      document.getElementById('payModalPlan').textContent = label + ' — ' + amount.toLocaleString('ru-RU') + ' \u20BD';
+      document.getElementById('payModalAmount').textContent = amount.toLocaleString('ru-RU');
+      document.getElementById('payEmail').value = '';
+      document.getElementById('payOverlay').classList.add('open');
+      document.body.style.overflow = 'hidden';
+      setTimeout(function() { document.getElementById('payEmail').focus(); }, 100);
+    }
+
+    function closePayModal() {
+      document.getElementById('payOverlay').classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    
+document.addEventListener('DOMContentLoaded',()=>{let overlay=document.getElementById('payOverlay');overlay.addEventListener('click',e=>{if(e.target===overlay)closePayModal()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closePayModal()});document.getElementById('payForm').onsubmit=e=>{e.preventDefault();closePayModal()};document.getElementById('licenseForm').onsubmit=e=>{e.preventDefault();let r=document.getElementById('licenseResult');r.textContent='Демонстрационная версия: проверка лицензий отключена.';r.className='license-result show'};});</script>
+
+  <!-- Payment Modal -->
+  <div class="pay-overlay" id="payOverlay">
+    <div class="pay-modal">
+      <button class="pay-modal-close" onclick="closePayModal()">&times;</button>
+      <h3>Оформление подписки</h3>
+      <div class="pay-modal-plan" id="payModalPlan"></div>
+      <form id="payForm">
+        <label for="payEmail">Email для получения лицензионного ключа</label>
+        <input type="email" id="payEmail" value="demo@example.com" readonly>
+        <div class="pay-modal-info">
+          <strong>Демонстрация оформления:</strong><br>
+          Сумма: <strong><span id="payModalAmount"></span> &#8381;</strong><br>
+          В портфолио оплата отключена.<br>
+          Данные не отправляются.
+        </div>
+        <button type="submit" class="pay-modal-submit">Закрыть демо</button>
+      </form>
+      <div class="pay-modal-footer">
+        Вопросы? <span>Business Radar</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

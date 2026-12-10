@@ -1159,7 +1159,22 @@
     }
     .pay-modal-footer a { color: #06b6d4; text-decoration: underline; }
   </style>
-</head>
+<style>
+.radar-ping{position:fixed;z-index:2147483640;width:54px;height:54px;margin:-27px;pointer-events:none;border:2px solid #5ae9ff;border-radius:50%;box-shadow:0 0 0 1px #073846,inset 0 0 8px #32beda70;animation:radar-tap .5s ease-out forwards}
+@keyframes radar-tap{0%{transform:scale(.14);opacity:1}55%{opacity:.9}100%{transform:scale(1.25);opacity:0}}
+#navShade{display:none}
+@media(max-width:768px){
+ .navbar.menu-open,.navbar.scrolled.menu-open{background:#101627;backdrop-filter:none;-webkit-backdrop-filter:none;transition:none}
+ #mobileToggle{align-items:center;justify-content:center;min-width:46px;min-height:46px}
+ .navbar .nav-links{position:fixed;inset:72px 0 auto auto;width:min(86vw,350px);height:calc(100vh - 72px);height:calc(100dvh - 72px);box-sizing:border-box;background:#101b30;backdrop-filter:none;-webkit-backdrop-filter:none;overflow-y:auto;overscroll-behavior:contain;align-items:stretch;padding:12px 20px max(24px,env(safe-area-inset-bottom));border-left:1px solid #354763;visibility:hidden;pointer-events:none;z-index:2;transform:translateX(100%);transition:transform .23s ease-out}
+ .navbar .nav-links.open{transform:none;visibility:visible;pointer-events:auto}
+ .navbar .nav-links a{color:#f5f9ff;font-weight:600;line-height:1.35;padding:16px 4px;border-color:#34435b}
+ .navbar .nav-links a:active,.navbar .nav-links a:focus-visible{background:#213854;color:white}
+ .navbar .nav-links a.nav-cta{display:flex;color:#041725;background:#69dded;border:0;text-align:center;border-radius:10px;padding:14px 10px}
+ #navShade:not([hidden]){display:block;position:fixed;inset:72px 0 0;border:0;background:rgba(4,8,18,.78);width:100%;height:calc(100dvh - 72px);z-index:1;cursor:pointer}
+}
+@media(prefers-reduced-motion:reduce){.radar-ping{display:none}.navbar .nav-links{transition:none}}
+</style></head>
 <body>
 
   <!-- ==================== NAVBAR ==================== -->
@@ -1595,17 +1610,12 @@
     const mobileToggle = document.getElementById('mobileToggle');
     const navLinks = document.getElementById('navLinks');
 
-    mobileToggle.addEventListener('click', function() {
-      this.classList.toggle('active');
-      navLinks.classList.toggle('open');
-      document.body.style.overflow = navLinks.classList.contains('open') ? 'hidden' : '';
-    });
-
-    function closeMenu() {
-      mobileToggle.classList.remove('active');
-      navLinks.classList.remove('open');
-      document.body.style.overflow = '';
-    }
+    const shade=document.createElement('button');shade.id='navShade';shade.type='button';shade.hidden=true;shade.tabIndex=-1;shade.setAttribute('aria-label','Закрыть меню');document.getElementById('navbar').append(shade);
+    mobileToggle.setAttribute('aria-controls','navLinks');mobileToggle.setAttribute('aria-expanded','false');
+    function setMenu(open){mobileToggle.classList.toggle('active',open);navLinks.classList.toggle('open',open);document.getElementById('navbar').classList.toggle('menu-open',open);shade.hidden=!open;mobileToggle.setAttribute('aria-expanded',String(open));mobileToggle.setAttribute('aria-label',open?'Закрыть меню':'Открыть меню');document.body.style.overflow=open?'hidden':'';}
+    function closeMenu(){setMenu(false)}
+    mobileToggle.addEventListener('click',()=>setMenu(!navLinks.classList.contains('open')));shade.onclick=closeMenu;document.querySelector('.navbar-logo').addEventListener('click',closeMenu);document.addEventListener('keydown',e=>{if(e.key==='Escape'&&navLinks.classList.contains('open')){closeMenu();mobileToggle.focus()}});matchMedia('(max-width:768px)').addEventListener('change',()=>{if(navLinks.classList.contains('open'))closeMenu()});
+    let touchStart=null;document.addEventListener('pointerdown',e=>{if(e.isPrimary && e.button===0)touchStart=[e.pointerId,e.clientX,e.clientY]},{passive:true,capture:true});document.addEventListener('pointercancel',()=>{touchStart=null},true);document.addEventListener('pointerup',e=>{const start=touchStart;touchStart=null;if(!start || start[0]!==e.pointerId || Math.hypot(start[1]-e.clientX,start[2]-e.clientY)>12 || matchMedia('(prefers-reduced-motion:reduce)').matches)return;const ring=document.createElement('i');ring.className='radar-ping';ring.setAttribute('aria-hidden','true');ring.style.left=e.clientX+'px';ring.style.top=e.clientY+'px';document.body.append(ring);ring.addEventListener('animationend',()=>ring.remove(),{once:true});setTimeout(()=>ring.remove(),600)},{passive:true,capture:true});
 
     /* ===== NAVBAR SCROLL ===== */
     const navbar = document.getElementById('navbar');
